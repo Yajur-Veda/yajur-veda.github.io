@@ -1,0 +1,267 @@
+:root {
+  --bg: #09060f;
+  --bg-2: #170d16;
+  --card: rgba(34, 18, 16, 0.72);
+  --line: rgba(245, 158, 11, 0.24);
+  --gold: #f59e0b;
+  --gold-bright: #fde047;
+  --saffron: #ea580c;
+  --text: #fef3c7;
+  --muted: #cbb79d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #2d1409 0%, #170d16 42%, #09060f 100%);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+#embers {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+}
+
+.wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(9, 6, 15, 0.78);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.top .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+
+.brand {
+  font-family: Georgia, "Noto Serif Devanagari", serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--gold-bright);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+nav a:hover {
+  color: var(--gold-bright);
+}
+
+.hero {
+  text-align: center;
+  padding: 46px 0 36px;
+}
+
+.hero-banner {
+  width: 100%;
+  max-width: 980px;
+  border-radius: 16px;
+  box-shadow: 0 0 60px rgba(234, 88, 12, 0.25);
+  border: 1px solid var(--line);
+}
+
+.epigraph {
+  font-family: Georgia, "Noto Serif Devanagari", serif;
+  font-size: 20px;
+  color: var(--gold-bright);
+  margin: 26px 0 8px;
+}
+
+.lede {
+  max-width: 680px;
+  margin: 0 auto 26px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.cta-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14.5px;
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  background: linear-gradient(135deg, #ea580c, #d97706);
+  color: #fff8eb;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 24px rgba(245, 158, 11, 0.45);
+}
+
+.btn-outline {
+  background: rgba(245, 158, 11, 0.08);
+  color: var(--gold-bright);
+}
+
+.divider {
+  width: 100%;
+  margin: 14px 0;
+  opacity: 0.9;
+}
+
+section {
+  padding: 28px 0;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  color: var(--gold-bright);
+  margin: 0 0 8px;
+  letter-spacing: 0.01em;
+}
+
+.sec-sub {
+  color: var(--muted);
+  margin: 0 0 20px;
+  font-size: 15px;
+}
+
+.group-title {
+  font-size: 16px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 26px 0 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(234, 88, 12, 0.18);
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: #fff6dc;
+}
+
+.card p {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.card-links {
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card-links a {
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+.card-links a:hover {
+  text-decoration: underline;
+}
+
+.rules {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.rule {
+  background: var(--card);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.rule b {
+  color: var(--gold-bright);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.rule span {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  padding: 26px 0 42px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--gold-bright);
+  text-decoration: none;
+}
